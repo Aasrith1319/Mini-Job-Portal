@@ -1,4 +1,13 @@
-validate:
+name: Fix CI validation for multi-file project
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  validate:
     name: Validate HTML and Code
     runs-on: ubuntu-latest
 
@@ -41,12 +50,14 @@ validate:
             echo "ERROR - index.html too small"
             exit 1
           fi
+
           SIZE2=$(wc -c < app.js)
           echo "app.js size: $SIZE2 bytes"
           if [ $SIZE2 -lt 500 ]; then
             echo "ERROR - app.js too small"
             exit 1
           fi
+
           echo "All file size checks passed"
 
       - name: Validate HTML structure
@@ -57,15 +68,15 @@ validate:
             echo "ERROR - DOCTYPE missing"
             exit 1
           fi
+
           if grep -q "</html>" index.html; then
             echo "Closing tag found"
           else
             echo "ERROR - HTML not closed"
             exit 1
           fi
+
           echo "HTML validation passed"
 
       - name: List all project files
-        run: |
-          echo "Project files:"
-          ls -la
+        run: ls -la
