@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    container_name: mini-job-portal
+    ports:
+      - "8080:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
+      - ./app.js:/usr/share/nginx/html/app.js
+      - ./styles.css:/usr/share/nginx/html/styles.css
+    restart: unless-stopped
