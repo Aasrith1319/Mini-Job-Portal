@@ -1,27 +1,27 @@
 // ─── SVG ICONS ───────────────────────────────────────────────────────────────
 const ICONS = {
   briefcase: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>`,
-  search:    `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
-  user:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
-  building:  `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></svg>`,
-  chart:     `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>`,
-  bell:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>`,
-  logout:    `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>`,
-  plus:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>`,
-  edit:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>`,
-  trash:     `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>`,
-  check:     `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
-  x:         `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`,
-  map:       `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`,
-  clock:     `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
-  dollar:    `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>`,
-  eye:       `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
-  file:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
-  home:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
-  users:     `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
-  send:      `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`,
-  tag:       `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>`,
-  shield:    `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
+  search: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
+  user: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+  building: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></svg>`,
+  chart: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>`,
+  bell: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>`,
+  logout: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>`,
+  plus: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>`,
+  edit: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>`,
+  trash: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>`,
+  check: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+  x: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`,
+  map: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`,
+  clock: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+  dollar: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>`,
+  eye: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+  file: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
+  home: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
+  users: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+  send: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`,
+  tag: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>`,
+  shield: `<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
 };
 
 const icon = (name, size = 16) => (ICONS[name] || '').replace(/{s}/g, size);
@@ -31,13 +31,13 @@ const todayStr = () => new Date().toISOString().split('T')[0];
 const formatDate = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 
 const statusColors = {
-  applied:     { bg: '#dbeafe', text: '#1d4ed8' },
-  reviewing:   { bg: '#fef3c7', text: '#d97706' },
+  applied: { bg: '#dbeafe', text: '#1d4ed8' },
+  reviewing: { bg: '#fef3c7', text: '#d97706' },
   shortlisted: { bg: '#d1fae5', text: '#059669' },
-  rejected:    { bg: '#fee2e2', text: '#dc2626' },
-  accepted:    { bg: '#d1fae5', text: '#059669' },
-  active:      { bg: '#d1fae5', text: '#059669' },
-  closed:      { bg: '#fee2e2', text: '#dc2626' },
+  rejected: { bg: '#fee2e2', text: '#dc2626' },
+  accepted: { bg: '#d1fae5', text: '#059669' },
+  active: { bg: '#d1fae5', text: '#059669' },
+  closed: { bg: '#fee2e2', text: '#dc2626' },
 };
 
 const pill = (status) => {
@@ -65,8 +65,8 @@ let state = {
 };
 
 // ─── FIREBASE SHORTCUTS ───────────────────────────────────────────────────────
-const db      = () => window.fbDb;
-const auth    = () => window.fbAuth;
+const db = () => window.fbDb;
+const auth = () => window.fbAuth;
 const storage = () => window.fbStorage;
 
 const col = name => db().collection(name);
@@ -82,10 +82,10 @@ async function loadAllData() {
     col('applications').get(),
     col('notifications').get(),
   ]);
-  state.users        = usersSnap.docs.map(snap);
-  state.jobs         = jobsSnap.docs.map(snap);
+  state.users = usersSnap.docs.map(snap);
+  state.jobs = jobsSnap.docs.map(snap);
   state.applications = appsSnap.docs.map(snap);
-  state.notifications= notifsSnap.docs.map(snap);
+  state.notifications = notifsSnap.docs.map(snap);
 }
 
 // ─── STATE HELPERS (read from local cache) ───────────────────────────────────
@@ -102,12 +102,12 @@ async function login(email, password) {
     if (!userDoc.exists) return { error: 'User profile not found in database.' };
     state.currentUser = snap(userDoc);
     state.page = 'dashboard';
-    state.nav  = 'dashboard';
+    state.nav = 'dashboard';
     state.viewJob = null;
     // Refresh local caches so data is current
     await loadAllData();
     return { success: true };
-  } catch(e) {
+  } catch (e) {
     const msg = e.code === 'auth/invalid-credential' || e.code === 'auth/wrong-password' || e.code === 'auth/user-not-found'
       ? 'Invalid email or password.'
       : e.message;
@@ -118,22 +118,22 @@ async function login(email, password) {
 async function signup(data) {
   try {
     const cred = await auth().createUserWithEmailAndPassword(data.email, data.password);
-    const uid  = cred.user.uid;
+    const uid = cred.user.uid;
     const newUser = {
-      id:        uid,
-      role:      data.role,
-      name:      data.name,
-      email:     data.email,
+      id: uid,
+      role: data.role,
+      name: data.name,
+      email: data.email,
       createdAt: todayStr(),
-      profile:   null,
+      profile: null,
     };
     await col('users').doc(uid).set(newUser);
     state.users.push(newUser);
     state.currentUser = newUser;
     state.page = 'dashboard';
-    state.nav  = 'dashboard';
+    state.nav = 'dashboard';
     return { success: true };
-  } catch(e) {
+  } catch (e) {
     const msg = e.code === 'auth/email-already-in-use'
       ? 'Email already registered.'
       : e.message;
@@ -145,7 +145,7 @@ async function logout() {
   await auth().signOut();
   state.currentUser = null;
   state.page = 'landing';
-  state.nav  = 'dashboard';
+  state.nav = 'dashboard';
   state.viewJob = null;
 }
 
@@ -165,8 +165,8 @@ async function deleteUser(userId) {
   state.applications.filter(a => a.seekerId === userId).forEach(a => batch.delete(col('applications').doc(a.id)));
   await batch.commit();
   // Update local cache
-  state.users        = state.users.filter(u => u.id !== userId);
-  state.jobs         = state.jobs.filter(j => j.companyId !== userId);
+  state.users = state.users.filter(u => u.id !== userId);
+  state.jobs = state.jobs.filter(j => j.companyId !== userId);
   state.applications = state.applications.filter(a => a.seekerId !== userId);
 }
 
@@ -189,7 +189,7 @@ async function deleteJob(jobId) {
   batch.delete(col('jobs').doc(jobId));
   state.applications.filter(a => a.jobId === jobId).forEach(a => batch.delete(col('applications').doc(a.id)));
   await batch.commit();
-  state.jobs         = state.jobs.filter(j => j.id !== jobId);
+  state.jobs = state.jobs.filter(j => j.id !== jobId);
   state.applications = state.applications.filter(a => a.jobId !== jobId);
 }
 
@@ -230,7 +230,7 @@ async function markNotifRead(notifId) {
 
 async function markAllRead() {
   const unread = state.notifications.filter(n => n.userId === state.currentUser?.id && !n.read);
-  const batch  = db().batch();
+  const batch = db().batch();
   unread.forEach(n => batch.update(col('notifications').doc(n.id), { read: true }));
   await batch.commit();
   state.notifications = state.notifications.map(n =>
@@ -344,7 +344,7 @@ function renderLayout(content) {
               <button class="btn btn-ghost btn-sm" id="markAllReadBtn" style="font-size:12px">Mark all read</button>
             </div>
             ${userNotifs.length === 0 ? '<div class="empty" style="padding:24px"><p>No notifications</p></div>' :
-              [...userNotifs].reverse().map(n => `
+      [...userNotifs].reverse().map(n => `
                 <div class="notif-item${!n.read ? ' unread' : ''}" data-notif-id="${n.id}">
                   ${!n.read ? '<div class="notif-dot"></div>' : ''}
                   <div style="flex:1"><div class="notif-text">${n.message}</div><div class="notif-time">${formatDate(n.createdAt)}</div></div>
@@ -406,7 +406,8 @@ function renderLanding() {
   <div class="landing-jobs">
     <h2>Latest Opportunities</h2>
     <div class="card-grid">
-      ${activeJobs.map(job => { const co = getCompany(job.companyId); return `
+      ${activeJobs.map(job => {
+    const co = getCompany(job.companyId); return `
         <div class="job-card landing-job-card">
           <div class="job-card-header">
             <div><div class="job-title">${job.title}</div><div class="job-company">${co?.name || ''}</div></div>
@@ -417,7 +418,8 @@ function renderLanding() {
             <div class="job-meta-item">${icon('dollar', 12)} ${job.salary}</div>
           </div>
           <div class="job-tags"><span class="tag tag-type">${job.type}</span><span class="tag tag-cat">${job.category}</span></div>
-        </div>`; }).join('')}
+        </div>`;
+  }).join('')}
     </div>
     <div style="text-align:center;margin-top:24px">
       <button class="btn btn-primary" id="landingViewAll">View All Jobs →</button>
@@ -452,9 +454,7 @@ function renderAuth() {
       <button class="btn btn-primary" style="width:100%;justify-content:center" id="loginBtn">Sign In</button>
       <div style="margin-top:16px;font-size:12px;color:var(--muted);text-align:center">
         <strong>Demo accounts:</strong><br>
-        Admin: admin@jobportal.com / admin123<br>
-        Seeker: arjun@email.com / pass123<br>
-        Company: hr@technova.com / pass123
+        Admin: admin@jobportal.com / admin123
       </div>
     </div>
     <div id="authSignupForm" class="${state.authTab === 'signup' ? '' : 'hidden'}">
@@ -550,16 +550,19 @@ ${!profile ? `<div class="alert" style="background:var(--amber-light);color:var(
         return `<div style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
           <div><div style="font-weight:600;font-size:14px">${job?.title || ''}</div><div style="font-size:12px;color:var(--muted)">${co?.name || ''} · ${formatDate(app.appliedAt)}</div></div>
           <span class="pill" style="background:${sc.bg};color:${sc.text}">${app.status}</span>
-        </div>`;}).join('')}
+        </div>`;
+      }).join('')}
   </div>
   <div class="card">
     <h3 class="section-title">Recommended Jobs</h3>
-    ${activeJobs.slice(0, 4).map(job => { const co = state.users.find(u => u.id === job.companyId); return `
+    ${activeJobs.slice(0, 4).map(job => {
+        const co = state.users.find(u => u.id === job.companyId); return `
       <div style="padding:12px 0;border-bottom:1px solid var(--border)">
         <div style="font-weight:600;font-size:14px">${job.title}</div>
         <div style="font-size:12px;color:var(--muted)">${co?.name || ''} · ${job.location}</div>
         <div style="display:flex;gap:6px;margin-top:6px"><span class="tag tag-type" style="font-size:11px">${job.type}</span><span style="font-size:11px;color:var(--muted)">${job.salary}</span></div>
-      </div>`; }).join('')}
+      </div>`;
+      }).join('')}
   </div>
 </div>`;
 }
@@ -598,10 +601,10 @@ function renderJobSearch() {
   </div>
   <div style="font-size:13px;color:var(--muted);margin-bottom:16px">${filtered.length} job${filtered.length !== 1 ? 's' : ''} found</div>
   ${filtered.length === 0 ? '<div class="empty"><h3>No jobs found</h3><p>Try adjusting your filters</p></div>' :
-    `<div class="card-grid">${filtered.map(job => {
-      const co = state.users.find(u => u.id === job.companyId);
-      const hasApplied = applied.includes(job.id);
-      return `<div class="job-card" data-job-id="${job.id}">
+      `<div class="card-grid">${filtered.map(job => {
+        const co = state.users.find(u => u.id === job.companyId);
+        const hasApplied = applied.includes(job.id);
+        return `<div class="job-card" data-job-id="${job.id}">
         <div class="job-card-header">
           <div style="flex:1"><div class="job-title">${job.title}</div><div class="job-company">${co?.name || ''}</div></div>
           <div class="company-logo">${co?.profile?.logo || co?.name?.slice(0, 2) || ''}</div>
@@ -616,7 +619,8 @@ function renderJobSearch() {
           <span class="tag tag-cat">${job.category}</span>
           ${hasApplied ? '<span class="tag" style="background:var(--sage-light);color:var(--sage)">✓ Applied</span>' : ''}
         </div>
-      </div>`;}).join('')}</div>`}
+      </div>`;
+      }).join('')}</div>`}
 </div>`;
 }
 
@@ -663,7 +667,7 @@ function renderJobDetail(job) {
       </div>
       <div>
         ${hasApplied ? '<button class="btn btn-success" disabled>✓ Applied</button>' :
-          `<button class="btn btn-primary" id="applyNowBtn">${icon('send', 14)} Apply Now</button>`}
+      `<button class="btn btn-primary" id="applyNowBtn">${icon('send', 14)} Apply Now</button>`}
       </div>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
@@ -735,7 +739,7 @@ function renderMyApplications() {
 <div>
   <div class="page-header"><div><h2>My Applications</h2><p>Track your application status</p></div></div>
   ${myApps.length === 0 ? '<div class="empty"><h3>No applications yet</h3><p>Browse jobs and start applying!</p></div>' :
-    `<div style="display:flex;flex-direction:column;gap:12px">
+      `<div style="display:flex;flex-direction:column;gap:12px">
       ${[...myApps].reverse().map(app => {
         const job = state.jobs.find(j => j.id === app.jobId);
         const co = state.users.find(u => u.id === job?.companyId);
@@ -757,7 +761,8 @@ function renderMyApplications() {
             <span class="pill" style="background:${sc.bg};color:${sc.text};white-space:nowrap;flex-shrink:0">${app.status}</span>
           </div>
           <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)"><strong>Cover Letter:</strong> ${app.coverLetter}</div>
-        </div>`;}).join('')}
+        </div>`;
+      }).join('')}
     </div>`}
 </div>`;
 }
@@ -792,18 +797,18 @@ function renderSeekerProfile() {
         <div style="margin-top:20px">
           <h3 class="section-title">Resume</h3>
           ${profile.resumeDataUrl
-            ? `<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        ? `<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
                 ${icon('file', 16)}
                 <span style="font-size:14px;color:var(--slate);flex:1">${profile.resumeFileName || 'resume.pdf'}</span>
                 <a href="${profile.resumeDataUrl}" download="${profile.resumeFileName || 'resume.pdf'}" class="btn btn-secondary btn-sm">${icon('file', 13)} Download</a>
                 <button class="btn btn-primary btn-sm" id="viewMyResume">${icon('eye', 13)} View</button>
               </div>`
-            : `<div style="display:flex;align-items:center;gap:10px;color:var(--muted)">${icon('file', 16)}<span style="font-size:14px">No resume uploaded yet</span></div>`
-          }
+        : `<div style="display:flex;align-items:center;gap:10px;color:var(--muted)">${icon('file', 16)}<span style="font-size:14px">No resume uploaded yet</span></div>`
+      }
         </div>
       </div>
     </div>` :
-  `<div class="card" style="max-width:600px">
+      `<div class="card" style="max-width:600px">
     <h3 style="margin-bottom:20px;font-size:18px">${profile ? 'Edit Profile' : 'Set Up Your Profile'}</h3>
     <div class="form-row">
       <div class="form-group"><label class="form-label">Professional Title</label><input class="form-input" id="pfTitle" placeholder="e.g. Full Stack Developer" value="${profile?.title || ''}" /></div>
@@ -866,12 +871,12 @@ function bindSeekerProfile() {
     // Stage the raw File object — will be uploaded to Firebase Storage on save
     state._pendingResumeFile = file;
     const label = document.getElementById('resumeUploadLabel');
-    if (label) label.innerHTML = `<strong style="color:var(--sage)">✓ ${file.name}</strong><br><span style="font-size:12px;color:var(--muted)">Ready to save (${(file.size/1024).toFixed(0)} KB)</span>`;
+    if (label) label.innerHTML = `<strong style="color:var(--sage)">✓ ${file.name}</strong><br><span style="font-size:12px;color:var(--muted)">Ready to save (${(file.size / 1024).toFixed(0)} KB)</span>`;
   }
 
   document.getElementById('saveProfileBtn')?.addEventListener('click', async () => {
     showSpinner('Saving profile…');
-    let resumeDataUrl  = state.currentUser.profile?.resumeDataUrl  || null;
+    let resumeDataUrl = state.currentUser.profile?.resumeDataUrl || null;
     let resumeFileName = state.currentUser.profile?.resumeFileName || null;
 
     // If a new file was staged, upload it to Firebase Storage
@@ -879,9 +884,9 @@ function bindSeekerProfile() {
     if (state._pendingResumeFile) {
       try {
         const result = await uploadResume(state._pendingResumeFile, state.currentUser.id);
-        resumeDataUrl  = result.downloadUrl;
+        resumeDataUrl = result.downloadUrl;
         resumeFileName = result.fileName;
-      } catch(e) {
+      } catch (e) {
         hideSpinner();
         const errEl = document.getElementById('resumeFileError');
         if (errEl) { errEl.textContent = 'Resume upload failed: ' + e.message; errEl.classList.remove('hidden'); }
@@ -890,12 +895,12 @@ function bindSeekerProfile() {
     }
 
     const profileData = {
-      title:          document.getElementById('pfTitle').value,
-      experience:     document.getElementById('pfExp').value,
-      location:       document.getElementById('pfLoc').value,
-      phone:          document.getElementById('pfPhone').value,
-      skills:         document.getElementById('pfSkills').value.split(',').map(s => s.trim()).filter(Boolean),
-      bio:            document.getElementById('pfBio').value,
+      title: document.getElementById('pfTitle').value,
+      experience: document.getElementById('pfExp').value,
+      location: document.getElementById('pfLoc').value,
+      phone: document.getElementById('pfPhone').value,
+      skills: document.getElementById('pfSkills').value.split(',').map(s => s.trim()).filter(Boolean),
+      bio: document.getElementById('pfBio').value,
       resumeDataUrl,
       resumeFileName,
     };
@@ -910,7 +915,7 @@ function bindSeekerProfile() {
   });
 
   document.getElementById('viewMyResume')?.addEventListener('click', () => {
-    const url  = state.currentUser.profile?.resumeDataUrl;
+    const url = state.currentUser.profile?.resumeDataUrl;
     const name = state.currentUser.profile?.resumeFileName || 'resume.pdf';
     if (url) openResumeModal(url, name, state.currentUser.name);
   });
@@ -950,25 +955,27 @@ function renderCompanyDashboard() {
     <div class="card">
       <h3 class="section-title">My Job Postings</h3>
       ${myJobs.length === 0 ? '<div class="empty"><h3>No jobs posted yet</h3></div>' :
-        [...myJobs].slice(-4).reverse().map(job => {
-          const appCount = state.applications.filter(a => a.jobId === job.id).length;
-          const sc = statusColors[job.status] || statusColors.active;
-          return `<div style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
+      [...myJobs].slice(-4).reverse().map(job => {
+        const appCount = state.applications.filter(a => a.jobId === job.id).length;
+        const sc = statusColors[job.status] || statusColors.active;
+        return `<div style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
             <div><div style="font-weight:600;font-size:14px">${job.title}</div><div style="font-size:12px;color:var(--muted)">${appCount} application${appCount !== 1 ? 's' : ''} · ${formatDate(job.postedAt)}</div></div>
             <span class="pill" style="background:${sc.bg};color:${sc.text}">${job.status}</span>
-          </div>`;}).join('')}
+          </div>`;
+      }).join('')}
     </div>
     <div class="card">
       <h3 class="section-title">Recent Applications</h3>
       ${myApps.length === 0 ? '<div class="empty"><h3>No applications yet</h3></div>' :
-        [...myApps].slice(-4).reverse().map(app => {
-          const seeker = state.users.find(u => u.id === app.seekerId);
-          const job = state.jobs.find(j => j.id === app.jobId);
-          const sc = statusColors[app.status] || statusColors.applied;
-          return `<div style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
+      [...myApps].slice(-4).reverse().map(app => {
+        const seeker = state.users.find(u => u.id === app.seekerId);
+        const job = state.jobs.find(j => j.id === app.jobId);
+        const sc = statusColors[app.status] || statusColors.applied;
+        return `<div style="padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center">
             <div><div style="font-weight:600;font-size:14px">${seeker?.name || ''}</div><div style="font-size:12px;color:var(--muted)">For: ${job?.title || ''}</div></div>
             <span class="pill" style="background:${sc.bg};color:${sc.text}">${app.status}</span>
-          </div>`;}).join('')}
+          </div>`;
+      }).join('')}
     </div>
   </div>
 </div>`;
@@ -1032,12 +1039,12 @@ function renderManageJobs() {
 <div>
   <div class="page-header"><div><h2>Manage Jobs</h2><p>View and edit your job postings</p></div><button class="btn btn-primary" id="postNewJobBtn">${icon('plus', 14)} Post New Job</button></div>
   ${myJobs.length === 0 ? '<div class="empty"><h3>No jobs posted yet</h3><p>Click "Post New Job" to get started</p></div>' :
-  `<div class="table-wrap"><table>
+      `<div class="table-wrap"><table>
     <thead><tr><th>Job Title</th><th>Location</th><th>Type</th><th>Applications</th><th>Status</th><th>Actions</th></tr></thead>
     <tbody>${myJobs.map(job => {
-      const appCount = state.applications.filter(a => a.jobId === job.id).length;
-      const sc = statusColors[job.status] || statusColors.active;
-      return `<tr>
+        const appCount = state.applications.filter(a => a.jobId === job.id).length;
+        const sc = statusColors[job.status] || statusColors.active;
+        return `<tr>
         <td><div style="font-weight:600">${job.title}</div><div style="font-size:12px;color:var(--muted)">Posted: ${formatDate(job.postedAt)}</div></td>
         <td>${job.location}</td><td>${job.type}</td>
         <td><span class="pill" style="background:var(--slate-light);color:var(--slate)">${appCount}</span></td>
@@ -1047,7 +1054,8 @@ function renderManageJobs() {
           <button class="btn btn-ghost btn-sm" title="Toggle" data-toggle-job="${job.id}" data-job-status="${job.status}">${icon('eye', 15)}</button>
           <button class="btn btn-ghost btn-sm" style="color:var(--rust)" title="Delete" data-del-job="${job.id}">${icon('trash', 15)}</button>
         </div></td>
-      </tr>`;}).join('')}
+      </tr>`;
+      }).join('')}
     </tbody>
   </table></div>`}
 </div>`;
@@ -1086,13 +1094,13 @@ function renderViewApplicants() {
     <div style="font-size:13px;color:var(--muted);align-self:center">${filteredApps.length} application${filteredApps.length !== 1 ? 's' : ''}</div>
   </div>
   ${filteredApps.length === 0 ? '<div class="empty"><h3>No applications yet</h3></div>' :
-  `<div style="display:flex;flex-direction:column;gap:12px">
+      `<div style="display:flex;flex-direction:column;gap:12px">
     ${filteredApps.map(app => {
-      const seeker = state.users.find(u => u.id === app.seekerId);
-      const job = state.jobs.find(j => j.id === app.jobId);
-      const sc = statusColors[app.status] || statusColors.applied;
-      const showNote = state.noteApp === app.id;
-      return `<div class="card">
+        const seeker = state.users.find(u => u.id === app.seekerId);
+        const job = state.jobs.find(j => j.id === app.jobId);
+        const sc = statusColors[app.status] || statusColors.applied;
+        const showNote = state.noteApp === app.id;
+        return `<div class="card">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px">
           <div style="display:flex;gap:14px;flex:1">
             <div class="sidebar-avatar" style="width:44px;height:44px;font-size:15px;flex-shrink:0">${seeker?.name?.slice(0, 2).toUpperCase()}</div>
@@ -1130,7 +1138,8 @@ function renderViewApplicants() {
             <button class="btn btn-secondary btn-sm" data-cancel-note>Cancel</button>
           </div>
         </div>` : ''}
-      </div>`;}).join('')}
+      </div>`;
+      }).join('')}
   </div>`}
 </div>`;
 }
@@ -1193,7 +1202,7 @@ function renderCompanyProfile() {
         </div>
       </div>
     </div>` :
-  `<div class="card" style="max-width:600px">
+      `<div class="card" style="max-width:600px">
     <div class="form-row">
       <div class="form-group"><label class="form-label">Industry</label><input class="form-input" id="coPfIndustry" placeholder="e.g. Information Technology" value="${profile?.industry || ''}" /></div>
       <div class="form-group"><label class="form-label">Company Size</label><select class="form-select" id="coPfSize"><option value="">Select size</option>${sizes.map(s => `<option${profile?.size === s ? ' selected' : ''}>${s}</option>`).join('')}</select></div>
@@ -1263,8 +1272,10 @@ function renderAdminDashboard() {
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="card">
       <h3 class="section-title">Application Status Breakdown</h3>
-      ${statuses.map(s => { const count = applications.filter(a => a.status === s).length; const sc = statusColors[s] || statusColors.applied;
-        return `<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)"><span class="pill" style="background:${sc.bg};color:${sc.text}">${s}</span><strong>${count}</strong></div>`;}).join('')}
+      ${statuses.map(s => {
+    const count = applications.filter(a => a.status === s).length; const sc = statusColors[s] || statusColors.applied;
+    return `<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)"><span class="pill" style="background:${sc.bg};color:${sc.text}">${s}</span><strong>${count}</strong></div>`;
+  }).join('')}
     </div>
     <div class="card">
       <h3 class="section-title">Platform Activity</h3>
@@ -1300,16 +1311,17 @@ function renderAdminUsers() {
   <div class="table-wrap"><table>
     <thead><tr><th>User</th><th>Role</th><th>Email</th><th>Joined</th><th>Profile</th><th>Actions</th></tr></thead>
     <tbody>${filtered.map(user => {
-      const roleBg = user.role === 'jobseeker' ? 'var(--slate-light)' : user.role === 'company' ? 'var(--amber-light)' : 'var(--rust-light)';
-      const roleColor = user.role === 'jobseeker' ? 'var(--slate)' : user.role === 'company' ? 'var(--amber-dark)' : 'var(--rust)';
-      return `<tr>
+    const roleBg = user.role === 'jobseeker' ? 'var(--slate-light)' : user.role === 'company' ? 'var(--amber-light)' : 'var(--rust-light)';
+    const roleColor = user.role === 'jobseeker' ? 'var(--slate)' : user.role === 'company' ? 'var(--amber-dark)' : 'var(--rust)';
+    return `<tr>
         <td><div style="font-weight:600">${user.name}</div></td>
         <td><span class="pill" style="background:${roleBg};color:${roleColor}">${user.role}</span></td>
         <td style="font-size:13px;color:var(--muted)">${user.email}</td>
         <td style="font-size:13px;color:var(--muted)">${formatDate(user.createdAt)}</td>
         <td><span style="font-size:12px;color:${user.profile ? 'var(--sage)' : 'var(--muted)'}">${user.profile ? '✓ Set up' : 'Incomplete'}</span></td>
         <td><button class="btn btn-ghost btn-sm" style="color:var(--rust)" data-del-user="${user.id}">${icon('trash', 15)}</button></td>
-      </tr>`;}).join('')}
+      </tr>`;
+  }).join('')}
     </tbody>
   </table></div>
 </div>`;
@@ -1345,10 +1357,10 @@ function renderAdminJobs() {
   <div class="table-wrap"><table>
     <thead><tr><th>Job</th><th>Company</th><th>Type</th><th>Applications</th><th>Status</th><th>Actions</th></tr></thead>
     <tbody>${filtered.map(job => {
-      const co = state.users.find(u => u.id === job.companyId);
-      const appCount = state.applications.filter(a => a.jobId === job.id).length;
-      const sc = statusColors[job.status] || statusColors.active;
-      return `<tr>
+    const co = state.users.find(u => u.id === job.companyId);
+    const appCount = state.applications.filter(a => a.jobId === job.id).length;
+    const sc = statusColors[job.status] || statusColors.active;
+    return `<tr>
         <td><div style="font-weight:600">${job.title}</div><div style="font-size:12px;color:var(--muted)">${formatDate(job.postedAt)}</div></td>
         <td>${co?.name || ''}</td><td>${job.type}</td>
         <td><span class="pill" style="background:var(--slate-light);color:var(--slate)">${appCount}</span></td>
@@ -1357,7 +1369,8 @@ function renderAdminJobs() {
           <button class="btn btn-ghost btn-sm" data-admin-toggle="${job.id}" data-admin-job-status="${job.status}">${icon('eye', 15)}</button>
           <button class="btn btn-ghost btn-sm" style="color:var(--rust)" data-admin-del-job="${job.id}">${icon('trash', 15)}</button>
         </div></td>
-      </tr>`;}).join('')}
+      </tr>`;
+  }).join('')}
     </tbody>
   </table></div>
 </div>`;
@@ -1383,16 +1396,17 @@ function renderAdminApplications() {
   <div class="table-wrap"><table>
     <thead><tr><th>Applicant</th><th>Job</th><th>Company</th><th>Applied</th><th>Status</th></tr></thead>
     <tbody>${[...state.applications].reverse().map(app => {
-      const seeker = state.users.find(u => u.id === app.seekerId);
-      const job = state.jobs.find(j => j.id === app.jobId);
-      const co = state.users.find(u => u.id === job?.companyId);
-      const sc = statusColors[app.status] || statusColors.applied;
-      return `<tr>
+    const seeker = state.users.find(u => u.id === app.seekerId);
+    const job = state.jobs.find(j => j.id === app.jobId);
+    const co = state.users.find(u => u.id === job?.companyId);
+    const sc = statusColors[app.status] || statusColors.applied;
+    return `<tr>
         <td><div style="font-weight:600">${seeker?.name || ''}</div><div style="font-size:12px;color:var(--muted)">${seeker?.email || ''}</div></td>
         <td>${job?.title || ''}</td><td>${co?.name || ''}</td>
         <td style="font-size:13px;color:var(--muted)">${formatDate(app.appliedAt)}</td>
         <td><span class="pill" style="background:${sc.bg};color:${sc.text}">${app.status}</span></td>
-      </tr>`;}).join('')}
+      </tr>`;
+  }).join('')}
     </tbody>
   </table></div>
 </div>`;
@@ -1445,13 +1459,13 @@ auth().onAuthStateChanged(async (firebaseUser) => {
         await auth().signOut();
         state.page = 'landing';
       }
-    } catch(e) {
+    } catch (e) {
       console.error('Session restore failed:', e);
       state.page = 'landing';
     }
   } else {
     // No session — load public data (jobs/companies for landing page) then show landing
-    try { await loadAllData(); } catch(e) { /* non-fatal */ }
+    try { await loadAllData(); } catch (e) { /* non-fatal */ }
     state.page = 'landing';
   }
   render();
